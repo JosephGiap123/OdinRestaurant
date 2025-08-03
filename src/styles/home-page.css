@@ -1,0 +1,28 @@
+.home-title{
+	padding-block: 1em;
+	text-align: center;
+	font-size: 24px;
+}
+
+.home-body{
+	opacity: 0.95;
+	background-color: var(--main-bg-color);
+	width: 60%;
+	margin: 1em;
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+	border-radius: 1rem;
+}
+
+.card{
+	text-align: center;
+	background-color: var(--sec-bg-color);
+	width: 100%;
+	min-height: 100px;
+	padding-block: 1rem;
+}
+
+.card:first-line{
+	font-weight: bold;
+}

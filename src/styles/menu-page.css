@@ -1,0 +1,14 @@
+.menu-body{
+	opacity: 0.95;
+	background-color: var(--main-bg-color);
+	width: 60%;
+	margin: 1em;
+	gap: 1em;
+	border-radius: 1rem;
+}
+
+.menu-title{
+	padding-block: 1em;
+	text-align: center;
+	font-size: 24px;
+}
