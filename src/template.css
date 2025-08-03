@@ -1,4 +1,11 @@
+@font-face{
+	font-family: "Mozilla";
+	src: 
+		url('./assets/Mozilla.ttf') format('truetype');
+}
+
 :root{
+	--main-font: "Mozilla";
 	--main-bg-color: rgb(42, 49, 51);
 	--sec-bg-color: rgb(76, 98, 102);
 
@@ -10,6 +17,10 @@
 
 	--header-color: rgb(35, 39, 41);
 	overflow: hidden;
+}
+
+*{
+	font-family: var(--main-font), sans-serif;
 }
 
 nav{
