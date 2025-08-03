@@ -9,6 +9,7 @@
 	--sel-sec: rgb(186, 216, 209);
 
 	--header-color: rgb(35, 39, 41);
+	overflow: hidden;
 }
 
 nav{

@@ -5,10 +5,43 @@
 	margin: 1em;
 	gap: 1em;
 	border-radius: 1rem;
+	overflow-y: scroll;
+	display: grid;
 }
 
 .menu-title{
 	padding-block: 1em;
 	text-align: center;
 	font-size: 24px;
+}
+
+.menu-item{
+	margin-inline: 1em;
+	height: auto;
+	display: grid;
+	padding: 1em;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 30px 1fr;
+	gap: 1em;
+	background-color: var(--main-focus);
+	border: solid 2px var(--sec-focus);
+	border-radius: 1em;
+	grid-template-areas: 
+	"name price"
+	"image image";
+}
+
+.item-name{
+	grid-area: name;
+}
+
+.price{
+	grid-area: price;
+}
+
+.food-img{
+	grid-area: image;
+	width: 200px;
+	height: 200px;
+	object-fit: cover;
 }
