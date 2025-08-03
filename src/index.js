@@ -6,4 +6,4 @@ import loadHome from './page-js/home-page.js';
 import loadAbout from './page-js/about-page.js';
 import loadMenu from './page-js/menu-page.js';
 
-loadMenu();
+loadHome();
